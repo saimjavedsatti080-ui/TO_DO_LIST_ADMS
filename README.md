@@ -96,6 +96,10 @@ ToDoList_WinForms/
 ├── Database/
 │   ├── ToDoDB_Fixed.sql
 │   └── SampleData.sql
+│   └── 1_SQL_Schema.sql
+│   └── 2_Functions.sql
+│   └── 3_Procedures.sql
+│   └── 4_Triggers.sql
 ├── Forms/
 │   ├── LoginForm.cs
 │   ├── MainForm.cs
